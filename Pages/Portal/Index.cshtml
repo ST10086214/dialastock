@@ -1,0 +1,121 @@
+@page
+@{
+    ViewData["Title"] = "Portal";
+    Layout = "_AppLayout";
+}
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-12">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h1>Dashboard</h1>
+                <div class="btn-group">
+                    <a href="/App/Jobs/Create" class="btn btn-primary">CREATE JOB</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Stats Cards -->
+    <div class="row mb-4">
+        <div class="col-xl-3 col-md-6">
+            <div class="card bg-primary text-white mb-4">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <div class="text-xs font-weight-bold text-uppercase mb-1">Active Jobs</div>
+                            <div class="h5 mb-0">8</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-briefcase fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-xl-3 col-md-6">
+            <div class="card bg-success text-white mb-4">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <div class="text-xs font-weight-bold text-uppercase mb-1">Completed Today</div>
+                            <div class="h5 mb-0">3</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-check-circle fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-xl-3 col-md-6">
+            <div class="card bg-warning text-white mb-4">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <div class="text-xs font-weight-bold text-uppercase mb-1">Pending</div>
+                            <div class="h5 mb-0">5</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-clock fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-xl-3 col-md-6">
+            <div class="card bg-info text-white mb-4">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <div class="text-xs font-weight-bold text-uppercase mb-1">Team Members</div>
+                            <div class="h5 mb-0">12</div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-users fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="row">
+        <div class="col-lg-6">
+            <div class="card mb-4">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Quick Actions</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <a href="/Jobs" class="btn btn-outline-primary w-100 d-flex align-items-center justify-content-center p-3">
+                                <i class="fas fa-briefcase me-2"></i>
+                                View All Jobs
+                            </a>
+                        </div>
+                        <div class="col-sm-6">
+                            <a href="/App/Jobs/Create" class="btn btn-outline-primary w-100 d-flex align-items-center justify-content-center p-3">
+                                <i class="fas fa-plus me-2"></i>
+                                Create Job
+                            </a>
+                        </div>
+                        <div class="col-sm-6">
+                            <a href="/Users" class="btn btn-outline-primary w-100 d-flex align-items-center justify-content-center p-3">
+                                <i class="fas fa-users me-2"></i>
+                                Manage Users
+                            </a>
+                        </div>
+                        <div class="col-sm-6">
+                            <a href="/Messages" class="btn btn-outline-primary w-100 d-flex align-items-center justify-content-center p-3">
+                                <i class="fas fa-comments me-2"></i>
+                                Messages
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

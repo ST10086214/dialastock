@@ -1,0 +1,112 @@
+@page "{id?}"
+@{
+    ViewData["Title"] = "Job Report";
+    Layout = "_AppLayout";
+    
+    var jobId = RouteData.Values["id"]?.ToString() ?? "N/A";
+}
+
+<div class="container mt-4">
+    <div class="portal-header">
+        <h1>Job Report</h1>
+        <div>
+            <a href="/App/Jobs/Details/@jobId" class="btn btn-outline-primary me-2">BACK TO DETAILS</a>
+            <button class="btn btn-primary" onclick="window.print()">PRINT REPORT</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <div class="text-center mb-4">
+                <h2>Stocktake Report</h2>
+                <p class="lead">Job ID: @jobId</p>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <h5>Job Information</h5>
+                    <table class="table table-bordered">
+                        <tr>
+                            <td><strong>Job ID:</strong></td>
+                            <td>@jobId</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Location:</strong></td>
+                            <td>Bara</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Team:</strong></td>
+                            <td>jimmy</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Date:</strong></td>
+                            <td>Nov 04, 2025</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Status:</strong></td>
+                            <td><span class="badge bg-warning">In Progress</span></td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="col-md-6">
+                    <h5>Summary</h5>
+                    <table class="table table-bordered">
+                        <tr>
+                            <td><strong>Total Items:</strong></td>
+                            <td>1,247</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Items Counted:</strong></td>
+                            <td>892</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Remaining:</strong></td>
+                            <td>355</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Progress:</strong></td>
+                            <td>71.5%</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Variance:</strong></td>
+                            <td>12 items</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <h5>Progress Chart</h5>
+                <div class="progress" style="height: 30px;">
+                    <div class="progress-bar bg-success" role="progressbar" style="width: 71.5%" aria-valuenow="71.5" aria-valuemin="0" aria-valuemax="100">
+                        71.5% Complete
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <h5>Team Members</h5>
+                <ul class="list-group">
+                    <li class="list-group-item">Jimmy (Team Leader)</li>
+                    <li class="list-group-item">Sarah (Scanner)</li>
+                    <li class="list-group-item">Mike (Counter)</li>
+                    <li class="list-group-item">Anna (Verifier)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    @@media print {
+        .portal-header, .btn {
+            display: none !important;
+        }
+    }
+</style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        console.log('Report page loaded for job:', '@jobId');
+    });
+</script>

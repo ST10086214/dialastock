@@ -1,0 +1,318 @@
+@page "{id?}"
+@{
+    ViewData["Title"] = "Job Details";
+    Layout = "_AppLayout";
+    
+    var jobId = RouteData.Values["id"]?.ToString() ?? "N/A";
+}
+
+<div class="container mt-4">
+    <div class="portal-header">
+        <h1>Job Details</h1>
+        <div>
+            <a href="/Jobs" class="btn btn-outline-primary me-2">BACK TO JOBS</a>
+            <a href="/App/Jobs/Report/@jobId" class="btn btn-primary">VIEW REPORT</a>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-lg-8">
+            <div class="card">
+                <div class="card-body">
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <h5 class="card-title">Job Information</h5>
+                        </div>
+                        <div class="col-md-6 text-end">
+                            <span id="statusBadge" class="badge bg-warning">In Progress</span>
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4">
+                            <strong>Job ID:</strong>
+                        </div>
+                        <div class="col-sm-8">
+                            @jobId
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4">
+                            <strong>Location:</strong>
+                        </div>
+                        <div class="col-sm-8">
+                            <span id="jobLocation">Loading...</span>
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4">
+                            <strong>Team:</strong>
+                        </div>
+                        <div class="col-sm-8">
+                            <span id="jobTeam">Loading...</span>
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4">
+                            <strong>Date:</strong>
+                        </div>
+                        <div class="col-sm-8">
+                            <span id="jobDate">Loading...</span>
+                        </div>
+                    </div>
+
+                    <div class="row mb-3">
+                        <div class="col-sm-4">
+                            <strong>Status:</strong>
+                        </div>
+                        <div class="col-sm-8">
+                            <span id="jobStatus">Loading...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Quick Actions</h5>
+                    <div class="d-grid gap-2">
+                        <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#updateStatusModal">UPDATE STATUS</button>
+                        <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#assignTeamModal">ASSIGN TEAM</button>
+                        <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#sendMessageModal">SEND MESSAGE</button>
+                        <button class="btn btn-outline-primary" id="generateReportBtn">GENERATE REPORT</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Update Status Modal -->
+<div class="modal fade" id="updateStatusModal" tabindex="-1" aria-labelledby="updateStatusModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="updateStatusModalLabel">Update Job Status</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="mb-3">
+                    <label for="statusSelect" class="form-label">Select Status</label>
+                    <select class="form-select" id="statusSelect">
+                        <option value="In Progress" selected>In Progress</option>
+                        <option value="Completed">Completed</option>
+                        <option value="On Hold">On Hold</option>
+                        <option value="Cancelled">Cancelled</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label for="statusNotes" class="form-label">Notes (Optional)</label>
+                    <textarea class="form-control" id="statusNotes" rows="3" placeholder="Add any notes about the status change..."></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-primary" id="saveStatusBtn">Save Changes</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Assign Team Modal -->
+<div class="modal fade" id="assignTeamModal" tabindex="-1" aria-labelledby="assignTeamModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="assignTeamModalLabel">Assign Team</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="mb-3">
+                    <label for="teamSelect" class="form-label">Select Team</label>
+                    <select class="form-select" id="teamSelect">
+                        <option value="jimmy" selected>Jimmy's Team</option>
+                        <option value="alpha">Alpha Team</option>
+                        <option value="bravo">Bravo Team</option>
+                        <option value="charlie">Charlie Team</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label for="teamNotes" class="form-label">Notes (Optional)</label>
+                    <textarea class="form-control" id="teamNotes" rows="3" placeholder="Add any notes about the team assignment..."></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-primary" id="saveTeamBtn">Assign Team</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Send Message Modal -->
+<div class="modal fade" id="sendMessageModal" tabindex="-1" aria-labelledby="sendMessageModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="sendMessageModalLabel">Send Message</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="mb-3">
+                    <label for="messageRecipient" class="form-label">Recipient</label>
+                    <input type="text" class="form-control" id="messageRecipient" value="Jimmy's Team" readonly>
+                </div>
+                <div class="mb-3">
+                    <label for="messageSubject" class="form-label">Subject</label>
+                    <input type="text" class="form-control" id="messageSubject" placeholder="Enter message subject...">
+                </div>
+                <div class="mb-3">
+                    <label for="messageContent" class="form-label">Message</label>
+                    <textarea class="form-control" id="messageContent" rows="5" placeholder="Type your message here..."></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-primary" id="sendMessageModalBtn">Send Message</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Toast Notification -->
+<div class="toast-container position-fixed top-0 end-0 p-3">
+    <div id="actionToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="toast-header">
+            <strong class="me-auto">Job Details</strong>
+            <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+        <div class="toast-body" id="toastMessage">
+            Action completed successfully!
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const jobId = '@jobId';
+        console.log('Loading details for job:', jobId);
+
+        // Initialize Bootstrap components
+        const updateStatusModal = new bootstrap.Modal(document.getElementById('updateStatusModal'));
+        const assignTeamModal = new bootstrap.Modal(document.getElementById('assignTeamModal'));
+        const sendMessageModal = new bootstrap.Modal(document.getElementById('sendMessageModal'));
+        const actionToast = new bootstrap.Toast(document.getElementById('actionToast'));
+
+        // Load initial job data
+        setTimeout(() => {
+            document.getElementById('jobLocation').textContent = 'Bara';
+            document.getElementById('jobTeam').textContent = 'jimmy';
+            document.getElementById('jobDate').textContent = 'Nov 04, 2025';
+            document.getElementById('jobStatus').textContent = 'In Progress';
+        }, 500);
+
+        // Update Status functionality
+        document.getElementById('saveStatusBtn').addEventListener('click', function() {
+            const newStatus = document.getElementById('statusSelect').value;
+            const statusNotes = document.getElementById('statusNotes').value;
+            
+            // Update UI
+            document.getElementById('jobStatus').textContent = newStatus;
+            
+            // Update badge
+            const statusBadge = document.getElementById('statusBadge');
+            statusBadge.textContent = newStatus;
+            
+            // Change badge color based on status
+            switch(newStatus) {
+                case 'Completed':
+                    statusBadge.className = 'badge bg-success';
+                    break;
+                case 'On Hold':
+                    statusBadge.className = 'badge bg-warning';
+                    break;
+                case 'Cancelled':
+                    statusBadge.className = 'badge bg-danger';
+                    break;
+                default:
+                    statusBadge.className = 'badge bg-warning';
+            }
+            
+            // Show notification
+            showToast(`Status updated to: ${newStatus}`);
+            
+            // Close modal
+            updateStatusModal.hide();
+            
+            // In a real application, you would send this to the server
+            console.log(`Status updated to: ${newStatus}`, `Notes: ${statusNotes}`);
+        });
+
+        // Assign Team functionality
+        document.getElementById('saveTeamBtn').addEventListener('click', function() {
+            const newTeam = document.getElementById('teamSelect').value;
+            const teamNotes = document.getElementById('teamNotes').value;
+            
+            // Update UI
+            document.getElementById('jobTeam').textContent = newTeam;
+            
+            // Show notification
+            showToast(`Team assigned: ${newTeam}`);
+            
+            // Close modal
+            assignTeamModal.hide();
+            
+            // In a real application, you would send this to the server
+            console.log(`Team assigned: ${newTeam}`, `Notes: ${teamNotes}`);
+        });
+
+        // Send Message functionality
+        document.getElementById('sendMessageModalBtn').addEventListener('click', function() {
+            const subject = document.getElementById('messageSubject').value;
+            const content = document.getElementById('messageContent').value;
+            
+            if (!subject.trim()) {
+                alert('Please enter a subject for your message.');
+                return;
+            }
+            
+            // Show notification
+            showToast(`Message "${subject}" sent successfully`);
+            
+            // Close modal
+            sendMessageModal.hide();
+            
+            // Clear form
+            document.getElementById('messageSubject').value = '';
+            document.getElementById('messageContent').value = '';
+            
+            // In a real application, you would send this to the server
+            console.log(`Message sent: ${subject}`, `Content: ${content}`);
+        });
+
+        // Generate Report functionality
+        document.getElementById('generateReportBtn').addEventListener('click', function() {
+            showToast('Report generated and downloaded');
+            
+            // In a real application, this would trigger a file download
+            // For demo purposes, we'll simulate a download
+            setTimeout(() => {
+                const link = document.createElement('a');
+                link.href = '#';
+                link.download = `job-report-${jobId}.pdf`;
+                link.click();
+            }, 1000);
+        });
+
+        // Helper function to show toast notifications
+        function showToast(message) {
+            document.getElementById('toastMessage').textContent = message;
+            actionToast.show();
+        }
+    });
+</script>

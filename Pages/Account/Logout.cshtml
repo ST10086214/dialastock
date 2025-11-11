@@ -1,0 +1,11 @@
+@page
+@{
+    ViewData["Title"] = "Logout";
+    Layout = "_AppLayout";
+}
+
+<script>
+    sessionStorage.clear();
+    localStorage.clear();
+    window.location.href = '/Account/Login';
+</script>

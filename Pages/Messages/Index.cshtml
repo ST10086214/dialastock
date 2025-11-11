@@ -1,0 +1,249 @@
+@page
+@model dialastock.Pages.Messages.IndexModel
+@{
+    ViewData["Title"] = "Messages";
+    Layout = "_AppLayout";
+}
+
+<div class="container mt-4">
+    <div class="portal-header">
+        <h1>Messages</h1>
+    </div>
+
+    <!-- Messages List -->
+    <div class="message-list">
+        <!-- Message Group 1 -->
+        <div class="message-group">
+            <div class="message-sender">Client User</div>
+            
+            <div class="message-bubble received">
+                <div class="message-content">Hello, I'd like to schedule a stocktake for next month.</div>
+                <div class="message-time">May 15, 09:30</div>
+            </div>
+            
+            <div class="message-bubble sent">
+                <div class="message-content">Sure, I can help with that. What dates are you considering?</div>
+                <div class="message-time">May 15, 09:32</div>
+            </div>
+
+            <div class="message-bubble received">
+                <div class="message-content">Please ensure all team members check in on time tomorrow.</div>
+                <div class="message-time">May 19, 14:30</div>
+            </div>
+        </div>
+
+        <!-- Message Group 2 -->
+        <div class="message-group">
+            <div class="message-sender">Group Leader</div>
+            
+            <div class="message-bubble received">
+                <div class="message-content">We've completed the stocktake at the main warehouse. The team found everything in good order.</div>
+                <div class="message-time">May 20, 18:20</div>
+            </div>
+            
+            <div class="message-bubble sent">
+                <div class="message-content">Great work! Please upload the final report when ready.</div>
+                <div class="message-time">May 20, 18:25</div>
+            </div>
+
+            <div class="message-bubble received">
+                <div class="message-content">The report for your recent stocktake is now available. You can download it from the Reports section.</div>
+                <div class="message-time">May 23, 16:45</div>
+            </div>
+        </div>
+
+        <!-- Message Group 3 -->
+        <div class="message-group">
+            <div class="message-sender">Client User</div>
+            
+            <div class="message-bubble received">
+                <div class="message-content">Thank you for the report. I have a question about the variance on page 5.</div>
+                <div class="message-time">May 24, 10:15</div>
+            </div>
+
+            <div class="message-bubble sent">
+                <div class="message-content">I'll review that section and get back to you shortly.</div>
+                <div class="message-time">May 24, 10:18</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Message Input -->
+    <div class="message-input-container">
+        <div class="message-input">
+            <input type="text" placeholder="Type your message..." class="message-text-input" id="messageInput">
+            <button class="btn btn-primary" id="sendMessage">Send</button>
+        </div>
+    </div>
+</div>
+
+<style>
+    .message-list {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        margin-bottom: 2rem;
+        max-height: 60vh;
+        overflow-y: auto;
+        padding-right: 1rem;
+        padding-bottom: 80px; /* Space for input */
+    }
+
+    .message-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .message-sender {
+        font-weight: 600;
+        color: #1e293b;
+        margin-bottom: 0.5rem;
+        font-size: 0.875rem;
+        padding: 0 0.5rem;
+    }
+
+    .message-bubble {
+        max-width: 70%;
+        padding: 0.75rem 1rem;
+        border-radius: 12px;
+        position: relative;
+        word-wrap: break-word;
+    }
+
+    .message-bubble.received {
+        background: #f1f5f9;
+        align-self: flex-start;
+        border-bottom-left-radius: 4px;
+    }
+
+    .message-bubble.sent {
+        background: #dc2626;
+        color: white;
+        align-self: flex-end;
+        border-bottom-right-radius: 4px;
+    }
+
+    .message-content {
+        margin-bottom: 0.25rem;
+        line-height: 1.4;
+    }
+
+    .message-time {
+        font-size: 0.75rem;
+        opacity: 0.8;
+        text-align: right;
+    }
+
+    .message-bubble.received .message-time {
+        color: #64748b;
+    }
+
+    .message-bubble.sent .message-time {
+        color: #fecaca;
+    }
+
+    .message-input-container {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: white;
+        border-top: 1px solid #e2e8f0;
+        padding: 1rem;
+        box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .message-input {
+        display: flex;
+        gap: 0.75rem;
+        max-width: 1200px;
+        margin: 0 auto;
+        align-items: center;
+    }
+
+    .message-text-input {
+        flex: 1;
+        padding: 0.75rem 1rem;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        font-size: 1rem;
+        transition: border-color 0.2s ease;
+    }
+
+    .message-text-input:focus {
+        outline: none;
+        border-color: #dc2626;
+        box-shadow: 0 0 0 2px rgba(220, 38, 38, 0.1);
+    }
+
+    /* Scrollbar styling */
+    .message-list::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    .message-list::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 3px;
+    }
+
+    .message-list::-webkit-scrollbar-thumb {
+        background: #c1c1c1;
+        border-radius: 3px;
+    }
+
+    .message-list::-webkit-scrollbar-thumb:hover {
+        background: #a8a8a8;
+    }
+</style>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const messageInput = document.getElementById('messageInput');
+            const sendButton = document.getElementById('sendMessage');
+            const messageList = document.querySelector('.message-list');
+
+            // Auto-scroll to bottom of messages
+            function scrollToBottom() {
+                messageList.scrollTop = messageList.scrollHeight;
+            }
+
+            // Send message function
+            function sendMessage() {
+                const message = messageInput.value.trim();
+                if (message) {
+                    // Create new message bubble
+                    const messageGroup = document.querySelector('.message-group:last-child');
+                    const newMessage = document.createElement('div');
+                    newMessage.className = 'message-bubble sent';
+                    newMessage.innerHTML = `
+                        <div class="message-content">${message}</div>
+                        <div class="message-time">Just now</div>
+                    `;
+                    messageGroup.appendChild(newMessage);
+                    
+                    // Clear input
+                    messageInput.value = '';
+                    
+                    // Scroll to bottom
+                    scrollToBottom();
+                }
+            }
+
+            // Event listeners
+            sendButton.addEventListener('click', sendMessage);
+            
+            messageInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    sendMessage();
+                }
+            });
+
+            // Initial scroll to bottom
+            scrollToBottom();
+
+            console.log('Messages page loaded successfully');
+        });
+    </script>
+}

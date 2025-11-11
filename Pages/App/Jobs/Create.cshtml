@@ -1,0 +1,158 @@
+@page
+@{
+    ViewData["Title"] = "Create Job";
+    Layout = "_AppLayout";
+}
+
+<div class="container mt-4">
+    <div class="portal-header">
+        <h1>Create New Job</h1>
+        <a href="/App/Jobs" class="btn btn-outline-primary">BACK TO JOBS</a>
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <form id="createJobForm">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label for="jobLocation" class="form-label">Location</label>
+                            <input type="text" class="form-control" id="jobLocation" required>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label for="jobTeam" class="form-label">Team</label>
+                            <select class="form-select" id="jobTeam" required>
+                                <option value="">Select Team</option>
+                                <option value="jimmy">Jimmy's Team</option>
+                                <option value="alpha">Alpha Team</option>
+                                <option value="bravo">Bravo Team</option>
+                                <option value="charlie">Charlie Team</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label for="jobDate" class="form-label">Date</label>
+                            <input type="date" class="form-control" id="jobDate" required>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label for="jobPriority" class="form-label">Priority</label>
+                            <select class="form-select" id="jobPriority" required>
+                                <option value="">Select Priority</option>
+                                <option value="high">High</option>
+                                <option value="medium">Medium</option>
+                                <option value="low">Low</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="jobDescription" class="form-label">Description (Optional)</label>
+                    <textarea class="form-control" id="jobDescription" rows="3" placeholder="Enter job description..."></textarea>
+                </div>
+
+                <div class="d-flex gap-2">
+                    <button type="button" class="btn btn-secondary" onclick="window.history.back()">Cancel</button>
+                    <button type="submit" class="btn btn-primary" id="createJobBtn">CREATE JOB</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- Toast Notification -->
+<div class="toast-container position-fixed top-0 end-0 p-3">
+    <div id="actionToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="toast-header">
+            <strong class="me-auto">Job Management</strong>
+            <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+        <div class="toast-body" id="toastMessage">
+            Job created successfully!
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        console.log('Create Job page loaded');
+
+        // Set today's date as default
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('jobDate').value = today;
+
+        const actionToast = new bootstrap.Toast(document.getElementById('actionToast'));
+
+        // Create Job functionality
+        document.getElementById('createJobForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const jobLocation = document.getElementById('jobLocation').value;
+            const jobTeam = document.getElementById('jobTeam').value;
+            const jobDate = document.getElementById('jobDate').value;
+            const jobPriority = document.getElementById('jobPriority').value;
+            const jobDescription = document.getElementById('jobDescription').value;
+
+            if (!jobLocation || !jobTeam || !jobDate || !jobPriority) {
+                showToast('Please fill in all required fields', 'error');
+                return;
+            }
+
+            // Show loading state
+            const createBtn = document.getElementById('createJobBtn');
+            createBtn.disabled = true;
+            createBtn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Creating...';
+
+            // Simulate API call - in real app, this would be your backend/Firebase
+            setTimeout(() => {
+                // Generate a random job ID
+                const jobId = 'JOB-' + Math.random().toString(36).substring(2, 8).toUpperCase();
+                
+                console.log('Creating job:', {
+                    id: jobId,
+                    location: jobLocation,
+                    team: jobTeam,
+                    date: jobDate,
+                    priority: jobPriority,
+                    description: jobDescription
+                });
+
+                showToast(`Job created successfully! ID: ${jobId}`);
+                
+                // Reset form
+                document.getElementById('createJobForm').reset();
+                document.getElementById('jobDate').value = today;
+                
+                // Redirect to jobs list after success
+                setTimeout(() => {
+                    window.location.href = '/App/Jobs';
+                }, 1500);
+                
+            }, 1000); // Simulate 1 second processing time
+        });
+
+        function showToast(message, type = 'success') {
+            const toastMessage = document.getElementById('toastMessage');
+            toastMessage.textContent = message;
+            
+            const toastHeader = document.querySelector('#actionToast .toast-header');
+            if (type === 'error') {
+                toastHeader.classList.add('bg-danger', 'text-white');
+                toastHeader.classList.remove('bg-success');
+            } else {
+                toastHeader.classList.add('bg-success', 'text-white');
+                toastHeader.classList.remove('bg-danger');
+            }
+            
+            actionToast.show();
+        }
+    });
+</script>

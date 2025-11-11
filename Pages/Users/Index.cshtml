@@ -1,0 +1,436 @@
+@page
+@{
+    ViewData["Title"] = "Users";
+    Layout = "_AppLayout";
+}
+
+<div class="container-fluid">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h1>Users</h1>
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#addUserModal">
+            <i class="fas fa-plus me-2"></i>ADD USER
+        </button>
+    </div>
+
+    <div class="card">
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-hover" id="usersTable">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Role</th>
+                            <th>Login Code</th>
+                            <th>Contact</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="usersTableBody">
+                        <tr>
+                            <td>Risima Gala</td>
+                            <td><span class="badge bg-info">Manager</span></td>
+                            <td>MGR-E5B64B28</td>
+                            <td>1234567890</td>
+                            <td><span class="badge bg-success">Active</span></td>
+                            <td>
+                                <button class="btn btn-sm btn-outline-primary me-1 edit-user" data-user-id="1" data-user-name="Risima Gala" data-user-role="Manager" data-user-contact="1234567890">Edit</button>
+                                <button class="btn btn-sm btn-outline-danger deactivate-user" data-user-id="1" data-user-name="Risima Gala">Deactivate</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Ayanda Mhlaba</td>
+                            <td><span class="badge bg-info">Manager</span></td>
+                            <td>MGR-D8DAE91E</td>
+                            <td>0123456789</td>
+                            <td><span class="badge bg-success">Active</span></td>
+                            <td>
+                                <button class="btn btn-sm btn-outline-primary me-1 edit-user" data-user-id="2" data-user-name="Ayanda Mhlaba" data-user-role="Manager" data-user-contact="0123456789">Edit</button>
+                                <button class="btn btn-sm btn-outline-danger deactivate-user" data-user-id="2" data-user-name="Ayanda Mhlaba">Deactivate</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Dolly Molly</td>
+                            <td><span class="badge bg-secondary">Scanner</span></td>
+                            <td>SCN-5B8B2D50</td>
+                            <td>0123456789</td>
+                            <td><span class="badge bg-success">Active</span></td>
+                            <td>
+                                <button class="btn btn-sm btn-outline-primary me-1 edit-user" data-user-id="3" data-user-name="Dolly Molly" data-user-role="Scanner" data-user-contact="0123456789">Edit</button>
+                                <button class="btn btn-sm btn-outline-danger deactivate-user" data-user-id="3" data-user-name="Dolly Molly">Deactivate</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Add User Modal -->
+<div class="modal fade" id="addUserModal" tabindex="-1" aria-labelledby="addUserModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="addUserModalLabel">Add New User</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="addUserForm">
+                    <div class="mb-3">
+                        <label for="userName" class="form-label">Full Name</label>
+                        <input type="text" class="form-control" id="userName" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="userRole" class="form-label">Role</label>
+                        <select class="form-select" id="userRole" required>
+                            <option value="">Select Role</option>
+                            <option value="Manager">Manager</option>
+                            <option value="Scanner">Scanner</option>
+                            <option value="Admin">Admin</option>
+                            <option value="Viewer">Viewer</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="userContact" class="form-label">Contact Number</label>
+                        <input type="tel" class="form-control" id="userContact" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="userEmail" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="userEmail">
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-primary" id="saveUserBtn">Add User</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Edit User Modal -->
+<div class="modal fade" id="editUserModal" tabindex="-1" aria-labelledby="editUserModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="editUserModalLabel">Edit User</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="editUserForm">
+                    <input type="hidden" id="editUserId">
+                    <div class="mb-3">
+                        <label for="editUserName" class="form-label">Full Name</label>
+                        <input type="text" class="form-control" id="editUserName" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="editUserRole" class="form-label">Role</label>
+                        <select class="form-select" id="editUserRole" required>
+                            <option value="">Select Role</option>
+                            <option value="Manager">Manager</option>
+                            <option value="Scanner">Scanner</option>
+                            <option value="Admin">Admin</option>
+                            <option value="Viewer">Viewer</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label for="editUserContact" class="form-label">Contact Number</label>
+                        <input type="tel" class="form-control" id="editUserContact" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="editUserEmail" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="editUserEmail">
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-primary" id="updateUserBtn">Update User</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Confirmation Modal -->
+<div class="modal fade" id="confirmModal" tabindex="-1" aria-labelledby="confirmModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="confirmModalLabel">Confirm Action</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p id="confirmMessage">Are you sure you want to perform this action?</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-danger" id="confirmActionBtn">Confirm</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Toast Notification -->
+<div class="toast-container position-fixed top-0 end-0 p-3">
+    <div id="actionToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="toast-header">
+            <strong class="me-auto">Users Management</strong>
+            <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+        <div class="toast-body" id="toastMessage">
+            Action completed successfully!
+        </div>
+    </div>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        console.log('Users page loaded');
+
+        // Initialize Bootstrap components
+        const addUserModal = new bootstrap.Modal(document.getElementById('addUserModal'));
+        const editUserModal = new bootstrap.Modal(document.getElementById('editUserModal'));
+        const confirmModal = new bootstrap.Modal(document.getElementById('confirmModal'));
+        const actionToast = new bootstrap.Toast(document.getElementById('actionToast'));
+
+        let currentUserId = null;
+        let currentAction = null;
+        let userCounter = 4; // Start from 4 since we have 3 existing users
+
+        // Add User functionality - FIXED TO ADD TO TABLE
+        document.getElementById('saveUserBtn').addEventListener('click', function() {
+            const userName = document.getElementById('userName').value;
+            const userRole = document.getElementById('userRole').value;
+            const userContact = document.getElementById('userContact').value;
+            const userEmail = document.getElementById('userEmail').value;
+
+            if (!userName || !userRole || !userContact) {
+                showToast('Please fill in all required fields', 'error');
+                return;
+            }
+
+            // Generate a random login code
+            const loginCode = generateLoginCode(userRole);
+            
+            // ADD THE NEW USER TO THE TABLE
+            addUserToTable(userName, userRole, loginCode, userContact, userEmail);
+            
+            showToast(`User "${userName}" added successfully`);
+            addUserModal.hide();
+            
+            // Reset form
+            document.getElementById('addUserForm').reset();
+        });
+
+        // Function to add new user to the table
+        function addUserToTable(name, role, loginCode, contact, email) {
+            const tbody = document.getElementById('usersTableBody');
+            const newRow = document.createElement('tr');
+            
+            newRow.innerHTML = `
+                <td>${name}</td>
+                <td><span class="badge ${getRoleBadgeClass(role)}">${role}</span></td>
+                <td>${loginCode}</td>
+                <td>${contact}</td>
+                <td><span class="badge bg-success">Active</span></td>
+                <td>
+                    <button class="btn btn-sm btn-outline-primary me-1 edit-user" data-user-id="${userCounter}" data-user-name="${name}" data-user-role="${role}" data-user-contact="${contact}">Edit</button>
+                    <button class="btn btn-sm btn-outline-danger deactivate-user" data-user-id="${userCounter}" data-user-name="${name}">Deactivate</button>
+                </td>
+            `;
+            
+            tbody.appendChild(newRow);
+            
+            // Add event listeners to the new buttons
+            const newEditBtn = newRow.querySelector('.edit-user');
+            const newDeactivateBtn = newRow.querySelector('.deactivate-user');
+            
+            newEditBtn.addEventListener('click', function() {
+                const userId = this.getAttribute('data-user-id');
+                const userName = this.getAttribute('data-user-name');
+                const userRole = this.getAttribute('data-user-role');
+                const userContact = this.getAttribute('data-user-contact');
+
+                document.getElementById('editUserId').value = userId;
+                document.getElementById('editUserName').value = userName;
+                document.getElementById('editUserRole').value = userRole;
+                document.getElementById('editUserContact').value = userContact;
+
+                editUserModal.show();
+            });
+            
+            newDeactivateBtn.addEventListener('click', function() {
+                const userId = this.getAttribute('data-user-id');
+                const userName = this.getAttribute('data-user-name');
+                
+                currentUserId = userId;
+                currentAction = 'deactivate';
+                
+                document.getElementById('confirmMessage').textContent = `Are you sure you want to deactivate user "${userName}"?`;
+                confirmModal.show();
+            });
+            
+            userCounter++;
+        }
+
+        // Edit User functionality
+        document.querySelectorAll('.edit-user').forEach(button => {
+            button.addEventListener('click', function() {
+                const userId = this.getAttribute('data-user-id');
+                const userName = this.getAttribute('data-user-name');
+                const userRole = this.getAttribute('data-user-role');
+                const userContact = this.getAttribute('data-user-contact');
+
+                // Populate edit form
+                document.getElementById('editUserId').value = userId;
+                document.getElementById('editUserName').value = userName;
+                document.getElementById('editUserRole').value = userRole;
+                document.getElementById('editUserContact').value = userContact;
+
+                editUserModal.show();
+            });
+        });
+
+        // Update User functionality
+        document.getElementById('updateUserBtn').addEventListener('click', function() {
+            const userId = document.getElementById('editUserId').value;
+            const userName = document.getElementById('editUserName').value;
+            const userRole = document.getElementById('editUserRole').value;
+            const userContact = document.getElementById('editUserContact').value;
+            const userEmail = document.getElementById('editUserEmail').value;
+
+            if (!userName || !userRole || !userContact) {
+                showToast('Please fill in all required fields', 'error');
+                return;
+            }
+
+            // Update the table row
+            const row = document.querySelector(`.edit-user[data-user-id="${userId}"]`).closest('tr');
+            row.cells[0].textContent = userName;
+            row.cells[1].innerHTML = `<span class="badge ${getRoleBadgeClass(userRole)}">${userRole}</span>`;
+            row.cells[3].textContent = userContact;
+            
+            // Update the data attributes
+            const editBtn = row.querySelector('.edit-user');
+            editBtn.setAttribute('data-user-name', userName);
+            editBtn.setAttribute('data-user-role', userRole);
+            editBtn.setAttribute('data-user-contact', userContact);
+
+            showToast(`User "${userName}" updated successfully`);
+            editUserModal.hide();
+        });
+
+        // Deactivate User functionality
+        document.querySelectorAll('.deactivate-user').forEach(button => {
+            button.addEventListener('click', function() {
+                const userId = this.getAttribute('data-user-id');
+                const userName = this.getAttribute('data-user-name');
+                
+                currentUserId = userId;
+                currentAction = 'deactivate';
+                
+                document.getElementById('confirmMessage').textContent = `Are you sure you want to deactivate user "${userName}"?`;
+                confirmModal.show();
+            });
+        });
+
+        // Confirm Action
+        document.getElementById('confirmActionBtn').addEventListener('click', function() {
+            if (currentAction === 'deactivate') {
+                const row = document.querySelector(`.deactivate-user[data-user-id="${currentUserId}"]`).closest('tr');
+                const userName = row.cells[0].textContent;
+                
+                // Update status to inactive
+                row.cells[4].innerHTML = '<span class="badge bg-secondary">Inactive</span>';
+                
+                // Update button text and functionality
+                const deactivateBtn = row.querySelector('.deactivate-user');
+                deactivateBtn.textContent = 'Activate';
+                deactivateBtn.classList.remove('btn-outline-danger');
+                deactivateBtn.classList.add('btn-outline-success');
+                
+                // Remove old event listener and add new one for activate
+                deactivateBtn.replaceWith(deactivateBtn.cloneNode(true));
+                const newBtn = row.querySelector('.deactivate-user');
+                newBtn.addEventListener('click', function() {
+                    activateUser(currentUserId, userName);
+                });
+
+                showToast(`User "${userName}" deactivated successfully`);
+            }
+            
+            confirmModal.hide();
+            currentUserId = null;
+            currentAction = null;
+        });
+
+        // Activate User function
+        function activateUser(userId, userName) {
+            const row = document.querySelector(`.deactivate-user[data-user-id="${userId}"]`).closest('tr');
+            
+            // Update status to active
+            row.cells[4].innerHTML = '<span class="badge bg-success">Active</span>';
+            
+            // Update button text and functionality
+            const activateBtn = row.querySelector('.deactivate-user');
+            activateBtn.textContent = 'Deactivate';
+            activateBtn.classList.remove('btn-outline-success');
+            activateBtn.classList.add('btn-outline-danger');
+            
+            // Remove old event listener and add new one for deactivate
+            activateBtn.replaceWith(activateBtn.cloneNode(true));
+            const newBtn = row.querySelector('.deactivate-user');
+            newBtn.addEventListener('click', function() {
+                const userId = this.getAttribute('data-user-id');
+                const userName = this.getAttribute('data-user-name');
+                
+                currentUserId = userId;
+                currentAction = 'deactivate';
+                
+                document.getElementById('confirmMessage').textContent = `Are you sure you want to deactivate user "${userName}"?`;
+                confirmModal.show();
+            });
+
+            showToast(`User "${userName}" activated successfully`);
+        }
+
+        // Helper function to generate login code
+        function generateLoginCode(role) {
+            const prefix = role === 'Manager' ? 'MGR' : 
+                          role === 'Scanner' ? 'SCN' : 
+                          role === 'Admin' ? 'ADM' : 'USR';
+            const random = Math.random().toString(36).substring(2, 10).toUpperCase();
+            return `${prefix}-${random}`;
+        }
+
+        // Helper function to get badge class based on role
+        function getRoleBadgeClass(role) {
+            switch(role) {
+                case 'Manager': return 'bg-info';
+                case 'Scanner': return 'bg-secondary';
+                case 'Admin': return 'bg-warning';
+                case 'Viewer': return 'bg-primary';
+                default: return 'bg-secondary';
+            }
+        }
+
+        // Helper function to show toast notifications
+        function showToast(message, type = 'success') {
+            const toastMessage = document.getElementById('toastMessage');
+            toastMessage.textContent = message;
+            
+            // Update toast header color based on type
+            const toastHeader = document.querySelector('#actionToast .toast-header');
+            if (type === 'error') {
+                toastHeader.classList.add('bg-danger', 'text-white');
+                toastHeader.classList.remove('bg-success');
+            } else {
+                toastHeader.classList.add('bg-success', 'text-white');
+                toastHeader.classList.remove('bg-danger');
+            }
+            
+            actionToast.show();
+        }
+    });
+</script>

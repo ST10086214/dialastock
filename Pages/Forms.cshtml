@@ -1,0 +1,258 @@
+@page
+@model FormsModel
+@{
+    ViewData["Title"] = "Forms & Documents";
+    Layout = "_WebsiteLayout";
+}
+<!-- Forms Section -->
+<section class="section-padding position-relative" style="background-color: #dc2626; padding-bottom: 100px;">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h1 class="fw-bold mb-4 text-white" style="font-size: 3rem;">Forms</h1>
+            <p class="lead text-white" style="max-width: 800px; margin: 0 auto;">
+                Download or fill out our forms to get started with our services
+            </p>
+        </div>
+    </div>
+    <div class="wave-divider">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M0,120V73.71c47.79-22.2,103.59-32.17,158-28,70.36,5.37,136.33,33.31,206.8,37.5C438.64,87.57,512.34,66.33,583,47.95c69.27-18,138.3-24.88,209.4-13.08,36.15,6,69.85,17.84,104.45,29.34C989.49,95,1113,134.29,1200,67.53V120Z" opacity=".25" fill="#fca5a5"></path>
+            <path d="M0,120V104.19C13,83.08,27.64,63.14,47.69,47.95,99.41,8.73,165,9,224.58,28.42c31.15,10.15,60.09,26.07,89.67,39.8,40.92,19,84.73,46,130.83,49.67,36.26,2.85,70.9-9.42,98.6-31.56,31.77-25.39,62.32-62,103.63-73,40.44-10.79,81.35,6.69,119.13,24.28s75.16,39,116.92,43.05c59.73,5.85,113.28-22.88,168.9-38.84,30.2-8.66,59-6.17,87.09,7.5,22.43,10.89,48,26.93,60.65,49.24V120Z" opacity=".5" fill="#fca5a5"></path>
+            <path d="M0,120V114.37C149.93,61,314.09,48.68,475.83,77.43c43,7.64,84.23,20.12,127.61,26.46,59,8.63,112.48-12.24,165.56-35.4C827.93,42.78,886,24.76,951.2,30c86.53,7,172.46,45.71,248.8,84.81V120Z" fill="#ffffff"></path>
+        </svg>
+    </div>
+</section>
+
+<style>
+.wave-divider {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    line-height: 0;
+}
+
+.wave-divider svg {
+    width: 100%;
+    height: 80px;
+}
+</style>
+<div class="container my-5">
+    <div class="text-center mb-5">
+        <h1 class="fw-bold mb-3" style="font-size: 2.5rem;">Forms & Documents</h1>
+        <p class="lead text-muted">Fill out our form</p>
+    </div>
+
+    <div class="row g-4">
+        <!-- Student Application Card -->
+        <div class="col-lg-6">
+            <div class="card border-0 shadow-lg h-100" style="border-radius: 12px;">
+                <div class="card-header border-0 text-white py-3" style="background-color: #dc2626; border-radius: 12px 12px 0 0;">
+                    <h4 class="mb-0"><i class="fas fa-clipboard-list me-2"></i>Student Application</h4>
+                </div>
+                <div class="card-body p-4" style="background-color: #f8f9fa; border-radius: 0 0 12px 12px;">
+                    <div class="card border-0 h-100 shadow-sm" style="background-color: white; border-radius: 12px;">
+                        <div class="card-body p-4">
+                            <h6 class="fw-bold">Quick Application Request</h6>
+                            <p class="text-muted">Fill out our stocktaking application and find out if you qualify</p>
+                            <button class="btn px-4 py-2 fw-semibold" style="background-color: #dc2626; color: white; border-radius: 8px;" onclick="window.open('https://docs.google.com/forms/d/1I6sNRySZSyAoRr6AgRc3pNVo4OMuOm_ZNqkwzhtL_4M/viewform', '_blank')">
+                                Fill Form
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Business Client Form -->
+        <div class="col-lg-6">
+            <div class="card border-0 shadow-lg h-100" style="border-radius: 12px;">
+                <div class="card-header border-0 text-white py-3" style="background-color: #dc2626; border-radius: 12px 12px 0 0;">
+                    <h4 class="mb-0"><i class="fas fa-clipboard-list me-2"></i>Business Client?</h4>
+                </div>
+                <div class="card-body p-4" style="background-color: #f8f9fa; border-radius: 0 0 12px 12px;">
+                    <form id="contactForm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Full Name *</label>
+                                <input type="text" id="name" class="form-control border-0 shadow-sm" style="border-radius: 8px;" placeholder="Your full name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Company Name *</label>
+                                <input type="text" id="company" class="form-control border-0 shadow-sm" style="border-radius: 8px;" placeholder="Your company name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Email *</label>
+                                <input type="email" id="email" class="form-control border-0 shadow-sm" style="border-radius: 8px;" placeholder="business@example.com" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-semibold">Telephone *</label>
+                                <input type="tel" id="telephone" class="form-control border-0 shadow-sm" style="border-radius: 8px;" placeholder="+27 11 123 4567" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-semibold">Message *</label>
+                                <textarea id="message" class="form-control border-0 shadow-sm" style="border-radius: 8px; height: 120px;" placeholder="Tell us more about your business needs..." required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn border-0 shadow-sm w-100 py-2 fw-semibold" style="background-color: #dc2626; color: white; border-radius: 8px;">
+                                    Send Message
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="formMessage" class="mt-3"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Help Alert -->
+    <div class="row mt-4">
+        <div class="col-12">
+            <div class="alert border-0 shadow-sm" style="background-color: #f8f9fa; border-radius: 12px;">
+                <i class="fas fa-info-circle me-2" style="color: #dc2626;"></i>
+                <strong>Need Help?</strong> If you need assistance filling out any forms or have questions about our services, please <a href="/Contact" style="color: #dc2626;">contact us</a> directly.
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/9.22.0/firebase-app.js";
+        import { getFirestore, collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore.js";
+
+        const firebaseConfig1 = {
+            apiKey: "AIzaSyB6r04ytcjzytr_9AG9QNtKpdtBCqEuGoE",
+            authDomain: "dialastock-a8db5.firebaseapp.com",
+            projectId: "dialastock-a8db5",
+            storageBucket: "dialastock-a8db5.firebasestorage.app",
+            messagingSenderId: "547249067201",
+            appId: "1:547249067201:web:a1cc96c6888d8e92dd7040"
+        };
+
+        const firebaseConfig2 = {
+            apiKey: "AIzaSyDgLIJ8BDJgbEnrR1CtZnX6uzB9w7X35CA",
+            authDomain: "dial-stock-taker.firebaseapp.com",
+            projectId: "dial-stock-taker",
+            storageBucket: "dial-stock-taker.firebasestorage.app",
+            messagingSenderId: "1006488012167",
+            appId: "1:1006488012167:web:e247f37ceeb9d6df3dbf22",
+            measurementId: "G-SR3QT1BR9J"
+        };
+
+        document.addEventListener('DOMContentLoaded', async function() {
+            console.log("Contact form loading...");
+            
+            const contactForm = document.getElementById('contactForm');
+            const formMessage = document.getElementById('formMessage');
+            
+            if (!contactForm) return;
+            
+            try {
+                // Initialize both Firebase apps with unique names
+                const app1 = initializeApp(firebaseConfig1, "primary");
+                const app2 = initializeApp(firebaseConfig2, "secondary");
+                
+                const db1 = getFirestore(app1);
+                const db2 = getFirestore(app2);
+                
+                console.log("✅ Both Firebase apps connected!");
+                
+                contactForm.addEventListener('submit', async function(e) {
+                    e.preventDefault();
+                    
+                    const name = document.getElementById('name').value;
+                    const company = document.getElementById('company').value;
+                    const email = document.getElementById('email').value;
+                    const telephone = document.getElementById('telephone').value;
+                    const message = document.getElementById('message').value;
+                    
+                    if (!name || !company || !email || !telephone || !message) {
+                        formMessage.innerHTML = '<div class="alert alert-warning">Please fill all fields.</div>';
+                        return;
+                    }
+                    
+                    const submitBtn = contactForm.querySelector('button[type="submit"]');
+                    const originalText = submitBtn.textContent;
+                    submitBtn.textContent = 'Sending...';
+                    submitBtn.disabled = true;
+                    
+                    let successCount = 0;
+                    let errorMessages = [];
+                    
+                    try {
+                        console.log("📝 Saving to both Firestore databases...");
+                        
+                        const contactData = {
+                            name: name,
+                            company: company,
+                            email: email,
+                            telephone: telephone,
+                            message: message,
+                            timestamp: serverTimestamp(),
+                            status: 'new',
+                            type: 'business_client',
+                            source: 'website_contact_form',
+                            submittedAt: new Date().toISOString()
+                        };
+                        
+                        // Try to save to YOUR Firebase
+                        try {
+                            const docRef1 = await addDoc(collection(db1, 'contactMessages'), contactData);
+                            console.log("✅ Saved to YOUR Firebase with ID:", docRef1.id);
+                            successCount++;
+                        } catch (error1) {
+                            console.error("❌ Error saving to YOUR Firebase:", error1);
+                            errorMessages.push(`Your DB: ${error1.message}`);
+                        }
+                        
+                        // Try to save to OTHER Firebase
+                        try {
+                            const docRef2 = await addDoc(collection(db2, 'contactMessages'), contactData);
+                            console.log("✅ Saved to OTHER Firebase with ID:", docRef2.id);
+                            successCount++;
+                        } catch (error2) {
+                            console.error("❌ Error saving to OTHER Firebase:", error2);
+                            errorMessages.push(`Other DB: ${error2.message}`);
+                        }
+                        
+                        // Show appropriate message based on results
+                        if (successCount === 2) {
+                            formMessage.innerHTML = 
+                                '<div class="alert alert-success alert-dismissible fade show">✅ Message sent successfully to both databases! We\'ll contact you soon. <button type="button" class="btn-close" data-bs-dismiss="alert"></button></div>';
+                        } else if (successCount === 1) {
+                            formMessage.innerHTML = 
+                                `<div class="alert alert-warning alert-dismissible fade show">
+                                    ⚠️ Message sent to one database (${errorMessages.join(', ')}). We\'ll contact you soon.
+                                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                                </div>`;
+                        } else {
+                            throw new Error(`Failed to save to both databases: ${errorMessages.join('; ')}`);
+                        }
+                        
+                        contactForm.reset();
+                        
+                    } catch (error) {
+                        console.error("❌ Final Error:", error);
+                        formMessage.innerHTML = 
+                            `<div class="alert alert-danger alert-dismissible fade show">
+                                ❌ Failed to send message. Please email us directly at info@dialastocktaker.co.za
+                                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                            </div>`;
+                    } finally {
+                        submitBtn.textContent = originalText;
+                        submitBtn.disabled = false;
+                    }
+                });
+                
+            } catch (error) {
+                console.error("❌ Firebase Init Error:", error);
+                formMessage.innerHTML = 
+                    `<div class="alert alert-warning">
+                        Contact form not available. Please email us at info@dialastocktaker.co.za
+                    </div>`;
+            }
+        });
+    </script>
+}

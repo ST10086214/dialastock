@@ -1,0 +1,349 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+    Layout = "_WebsiteLayout";
+}
+
+<!-- Hero Section -->
+<style>
+.hero-section {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 120%;
+}
+
+.hero-bg-image {
+    width: 100%;
+    height: 120%;
+    object-fit: cover;
+    animation: zoomOnScroll 20s linear infinite alternate;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.container.position-relative {
+    z-index: 2;
+}
+
+@@keyframes zoomOnScroll {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.1);
+    }
+}
+
+.hero-bg-image {
+    transform: scale(1);
+    transition: transform 0.3s ease-out;
+}
+
+.hero-section.scrolled .hero-bg-image {
+    transform: scale(1.05);
+}
+</style>
+
+<script>
+window.addEventListener('scroll', function() {
+    const heroSection = document.querySelector('.hero-section');
+    const scrolled = window.pageYOffset;
+    const rate = scrolled * -0.5;
+    
+    if(heroSection) {
+        heroSection.style.transform = 'translateY(' + rate + 'px)';
+        
+        if(scrolled > 50) {
+            heroSection.classList.add('scrolled');
+        } else {
+            heroSection.classList.remove('scrolled');
+        }
+    }
+});
+</script>
+    <section class="hero-section position-relative">
+    <div class="hero-background">
+        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+             alt="Professional stocktaking team at work" 
+             class="hero-bg-image">
+        <div class="hero-overlay"></div>
+    </div>
+    <div class="container position-relative">
+        <div class="row align-items-center">
+            <div class="col-lg-6 hero-content">
+                <h1 class="text-white mb-5">Professional Stocktaking Services</h1>
+                <p class="lead text-white mb-5" style="font-size: 1.25rem; max-width: 500px;">
+                    South Africa's leading provider of professional stocktaking services, offering comprehensive 
+                    inventory management solutions for businesses of all sizes.
+                </p>
+                <div class="d-flex flex-column flex-sm-row gap-3">
+                    <a href="/Contact" class="btn btn-light btn-lg px-5 py-3 fw-semibold">
+                        Get Free Quote
+                    </a>
+                    <a href="/Services" class="btn btn-outline-light btn-lg px-5 py-3 fw-semibold">
+                        Our Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Features Section -->
+<section class="section-padding" style="background: white;">
+    <div class="container">
+        <div class="text-center mb-3">
+            <h2 class="fw-bold mb-3" style="font-size: 2.5rem;">Understanding Stocktaking</h2>
+        </div>
+        
+        <div class="row justify-content-center mb-3">
+            <div class="col-lg-10 text-center">
+                <p class="lead text-muted">
+                    Stocktake – a seemingly harmless word, but to a retailer a word which brings up memories of long days and nights, endless paperwork, continuous arguments about procedures and then the wait to see if one has to do it again. It is also a word which Dial a Stocktaker has adopted as it's core business. Their aim is to reduce the stress inherent in stocktaking and to supply management with an accurate count of all stock on hand.<br><br>
+                    Stocktakes can take various forms. Stocktakes can be performed one's own staff, casual staff or an outside organisation – or a combination of these. It can entail writing everything down and then capturing the results or scanning the results to obtain an immediate result. You can take stock after hours or close your store during trading hours. The result of a stocktake can result in management getting a large bonus or forcing them to choose another line of work. A stocktake is a vital part of any retail environment and if it is not done correctly everything else will seem a waste of time.
+                </p>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold mb-3" style="font-size: 2.5rem;">Why Use Dial a Stocktaker?</h2>
+                    <p class="lead text-muted">
+                       We proudly serve a diverse range of clients across South Africa, from retail giants to specialized businesses.
+                    </p>
+                </div>
+                
+                <div class="list-group list-group-flush">
+                    <div class="list-group-item border-0 bg-transparent py-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check text-primary mt-1 me-3"></i>
+                            <div class="text-start">
+                                <h5 class="fw-bold mb-2">Training</h5>
+                                <p class="text-muted mb-0">Our counters are all put through screening and thorough training sessions</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="list-group-item border-0 bg-transparent py-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check text-primary mt-1 me-3"></i>
+                            <div class="text-start">
+                                <h5 class="fw-bold mb-2">Experience</h5>
+                                <p class="text-muted mb-0">Well experienced vast stockers with over 4 years experience.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="list-group-item border-0 bg-transparent py-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check text-primary mt-1 me-3"></i>
+                            <div class="text-start">
+                                <h5 class="fw-bold mb-2">Physical Work</h5>
+                                <p class="text-muted mb-0">The counters have a high propensity for physical work and the financial reward is motivating.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="list-group-item border-0 bg-transparent py-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check text-primary mt-1 me-3"></i>
+                            <div class="text-start">
+                                <h5 class="fw-bold mb-2">Trained Coordinators</h5>
+                                <p class="text-muted mb-0">Dial a Stocktaker has fully trained Coordinators who take control of all the menial, but yet vital functions.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="list-group-item border-0 bg-transparent py-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check text-primary mt-1 me-3"></i>
+                            <div class="text-start">
+                                <h5 class="fw-bold mb-2">Save Admin Costs</h5>
+                                <p class="text-muted mb-0">Dial a Stocktaker will pay the stocktakers on your behalf thereby saving you time and administrative costs.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="list-group-item border-0 bg-transparent py-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check text-primary mt-1 me-3"></i>
+                            <div class="text-start">
+                                <h5 class="fw-bold mb-2">30 Years of Experience</h5>
+                                <p class="text-muted mb-0">We have at our disposal the expertise, experience and reliability gained from over 30 years of service with the temporary market.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="list-group-item border-0 bg-transparent py-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check text-primary mt-1 me-3"></i>
+                            <div class="text-start">
+                                <h5 class="fw-bold mb-2">Our Proposal</h5>
+                                <p class="text-muted mb-0">You identify an area of concern as a test case. Dial A Stocktaker assesses the job and quotes an appropriate</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Partners Section -->
+<section class="section-padding bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold mb-3" style="font-size: 2.5rem;">Trusted by Leading Brands</h2>
+                <p class="lead text-muted">
+                We proudly serve a diverse range of clients across South Africa, from retail giants to specialized businesses.
+                </p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card feature-card h-100">
+                    <div>
+                        <img src=https://dial-stock-connect-64.lovable.app/lovable-uploads/70181db0-3e80-4ce2-b51d-747b74c42d6a.png width="70" height="70">
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card feature-card h-100">
+                    <div>
+                        <img src=https://dial-stock-connect-64.lovable.app/lovable-uploads/9ee10830-c9d1-48ef-a2c5-a8cea9c7f8ed.png width="70" height="70">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="card feature-card h-100">
+                    <div>
+                        <img src=https://dial-stock-connect-64.lovable.app/lovable-uploads/f2faf683-a0ff-436d-9f77-748a54446cfb.png width="70" height="70">
+                    </div>
+                </div>
+            </div>
+                        
+            <div class="col-md-4">
+                <div class="card feature-card h-100">
+                    <div>
+                        <img src=https://dial-stock-connect-64.lovable.app/lovable-uploads/53ca3d9b-5100-4b2f-b072-b82a036f797a.png width="70" height="70">
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card feature-card h-100">
+                    <div>
+                        <img src=https://dial-stock-connect-64.lovable.app/lovable-uploads/8d1d8351-4b22-40e6-99da-d4e0c2c73cef.png width="70" height="70">
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card feature-card h-100">
+                    <div>
+                        <img src=https://dial-stock-connect-64.lovable.app/lovable-uploads/bb0601cd-f8c6-43eb-ad5f-7d599876d4ea.png width="70" height="70">
+                    </div>
+                </div>
+            </div>
+   
+            <div class="col-md-4">
+                <div class="card feature-card h-100">
+                    <div>
+                        <img src=https://dial-stock-connect-64.lovable.app/lovable-uploads/55c50978-13e0-433a-aef7-ae43f2af2a18.png width="70" height="70">
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card feature-card h-100">
+                    <div>
+                        <img src=https://static.vecteezy.com/system/resources/previews/023/871/097/non_2x/louis-vuitton-logo-brand-with-name-black-symbol-design-clothes-fashion-illustration-free-vector.jpg width="100" height="70">
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card feature-card h-100">
+                    <div>
+                        <img src=https://www.marklives.com/wp-content/uploads/Liberty-logo-slider.jpg width="100" height="70">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Proposal Section -->
+<section class="section-padding bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold mb-3" style="font-size: 2.5rem;">Our Proposal</h2>
+        </div>
+        
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body p-5">
+                        <div class="row align-items-center">
+                            <div class="col-md-8">
+                                <h4 class="fw-bold mb-4">Simple 2-Step Process</h4>
+                                <div class="d-flex align-items-start mb-3">
+                                    <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 32px; height: 32px; font-size: 0.9rem;">1</div>
+                                    <p class="mb-0">YOU identify an area of concern as a test case.</p>
+                                </div>
+                                <div class="d-flex align-items-start mb-4">
+                                    <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 32px; height: 32px; font-size: 0.9rem;">2</div>
+                                    <p class="mb-0">Dial a Stocktaker assesses the job and quotes an appropriate rate.</p>
+                                </div>
+                                
+                                <div class="mt-4">
+                                    <p class="text-muted mb-2"><strong>Please Note:</strong></p>
+                                    <p class="text-muted mb-3">The rate is determined by various factors including:</p>
+                                    <ul class="text-muted">
+                                        <li>No. of stocktakers required</li>
+                                        <li>Dates of stocktake</li>
+                                        <li>Duration of stocktake</li>
+                                        <li>Physical location</li>
+                                        <li>Level of skill required</li>
+                                    </ul>
+                                    <p class="text-muted">The agreed rate together with our terms and conditions of service will be sent to you for confirmation.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 text-center">
+                                <div class="d-flex flex-column align-items-center">
+                                    <div class="mb-4">
+                                        <i class="fas fa-clipboard-check text-primary" style="font-size: 3rem;"></i>
+                                    </div>
+                                    <a href="/Forms" class="btn btn-primary px-4 py-3 fw-semibold" style="font-size: 1rem; white-space: nowrap;">
+                                        Request a Quote
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+

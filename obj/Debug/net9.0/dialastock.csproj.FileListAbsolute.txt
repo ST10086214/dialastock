@@ -1,0 +1,512 @@
+C:\Users\RC_Student_lab\dialastock\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\RC_Student_lab\dialastock\bin\Debug\net9.0\appsettings.json
+C:\Users\RC_Student_lab\dialastock\bin\Debug\net9.0\dialastock.staticwebassets.runtime.json
+C:\Users\RC_Student_lab\dialastock\bin\Debug\net9.0\dialastock.staticwebassets.endpoints.json
+C:\Users\RC_Student_lab\dialastock\bin\Debug\net9.0\dialastock.exe
+C:\Users\RC_Student_lab\dialastock\bin\Debug\net9.0\dialastock.deps.json
+C:\Users\RC_Student_lab\dialastock\bin\Debug\net9.0\dialastock.runtimeconfig.json
+C:\Users\RC_Student_lab\dialastock\bin\Debug\net9.0\dialastock.dll
+C:\Users\RC_Student_lab\dialastock\bin\Debug\net9.0\dialastock.pdb
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\dialastock.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\dialastock.AssemblyInfoInputs.cache
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\dialastock.AssemblyInfo.cs
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\dialastock.csproj.CoreCompileInputs.cache
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\dialastock.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\dialastock.RazorAssemblyInfo.cache
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\dialastock.RazorAssemblyInfo.cs
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\scopedcss\bundle\dialastock.styles.css
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\scopedcss\projectbundle\dialastock.bundle.scp.css
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\dkx6dektoj-61n19gt1b8.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\szvijti0vz-xtxxf3hu2r.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\rcjib5cy8b-bqjiyaj88i.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\1a2plhgkcg-c2jlpeoesf.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\bfn2mdgw6r-erw9l3u2r3.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\iaxgmd0tig-aexeepp0ev.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\s9w37rmzcg-d7shbmvgxk.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\1d0e9sztj2-ausgxo2sd3.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\vksrudv0sp-k8d9w2qqmf.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\znd6uluqzp-cosvhxvwiu.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\02wfyb4o35-ub07r2b239.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\z1znv2ep2u-fvhpjtyr6v.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\g1eyek8etr-b7pk76d08c.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\2awajuvutr-fsbi9cje9m.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\20lla3y8my-rzd6atqjts.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\xbs9mi0gdv-ee0r1s7dh0.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\ka6wfto6jw-dxx9fxp4il.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\58p7fzg237-jd9uben2k1.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\6urud5u2ua-khv3u5hwcm.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\gw9k2p3az8-r4e9w2rdcm.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\wb99hwoof4-lcd1t2u6c8.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\u4t9pbt8z1-c2oey78nd0.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\a6qlzdf8co-tdbxkamptv.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\m81chkbh0j-j5mq2jizvt.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\msaqmxd2i0-06098lyss8.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\xb0x88fvom-nvvlpmu67g.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\kypqpc6t24-s35ty4nyc5.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\njepj4ydkx-pj5nd1wqec.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\7dhhrm1qli-46ein0sx1k.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\lz5aqlv9fh-v0zj4ognzu.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\fuvi4u5a9f-37tfw0ft22.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\kdigqz3pvv-hrwsygsryq.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\kxd4n8z81n-pk9g2wxc8p.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\cjmwfq9b8y-ft3s53vfgj.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\aip5thsqzh-6cfz1n2cew.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\ra9nh15xui-6pdc2jztkx.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\kkhyecgg3c-493y06b0oq.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\jtafz2nwne-iovd86k7lj.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\tpbbgocxds-vr1egmr9el.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\isgbaeboyu-kbrnm935zg.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\2dsh4w3ek3-jj8uyg4cgr.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\061w8fls20-y7v9cxd14o.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\mhvjx24adc-notf2xhcfb.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\vk5ht181vo-h1s4sie4z3.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\o32p2h9r8i-63fj8s7r0e.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\q0oi0v6n3s-0j3bgjxly4.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\qbm1z10pcj-47otxtyo56.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\mvftfsg5kz-4v8eqarkd7.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\9nkttsbawo-356vix0kms.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\pyyx12ppfl-83jwlth58m.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\ddmugm9cxj-mrlpezrjn3.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\3yi8b0tbjg-lzl9nlhx6b.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\dsx10e9db2-ag7o75518u.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\4bmon3agb0-x0q3zqp4vz.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\d5hwtzzb91-0i3buxo5is.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\28g3m6kg37-o1o13a6vjx.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\hp9qo480wj-ttgo8qnofa.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\3v15pe6qyp-2z0ns9nrw6.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\d218v5rb1d-muycvpuwrr.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\ytygscso3y-87fc7y1x7t.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\bjt377kdsg-mlv21k5csn.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\dialastock.dll
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\refint\dialastock.dll
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\dialastock.pdb
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\dialastock.genruntimeconfig.cache
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\ref\dialastock.dll
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\aa6r0i1a9f-lj1lobokpr.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\846up0wdgu-4nev0qnze9.gz
+C:\Users\RC_Student_lab\dialastock\obj\Debug\net9.0\compressed\l42ojnmqf7-4nev0qnze9.gz
+C:\dialastock\bin\Debug\net9.0\appsettings.Development.json
+C:\dialastock\bin\Debug\net9.0\appsettings.json
+C:\dialastock\bin\Debug\net9.0\dialastock.staticwebassets.runtime.json
+C:\dialastock\bin\Debug\net9.0\dialastock.staticwebassets.endpoints.json
+C:\dialastock\bin\Debug\net9.0\dialastock.exe
+C:\dialastock\bin\Debug\net9.0\dialastock.deps.json
+C:\dialastock\bin\Debug\net9.0\dialastock.runtimeconfig.json
+C:\dialastock\bin\Debug\net9.0\dialastock.dll
+C:\dialastock\bin\Debug\net9.0\dialastock.pdb
+C:\dialastock\bin\Debug\net9.0\Humanizer.dll
+C:\dialastock\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\dialastock\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\dialastock\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\dialastock\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\dialastock\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\dialastock\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\dialastock\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\dialastock\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\dialastock\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\dialastock\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\dialastock\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\dialastock\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\dialastock\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\dialastock\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\dialastock\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\dialastock\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\dialastock\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\dialastock\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\dialastock\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\dialastock\bin\Debug\net9.0\System.CodeDom.dll
+C:\dialastock\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\dialastock\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\dialastock\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\dialastock\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\dialastock\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\dialastock\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\dialastock\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\dialastock\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\dialastock\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\dialastock\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\dialastock\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\dialastock\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\dialastock\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\dialastock\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\dialastock\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\dialastock\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\dialastock\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\dialastock\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\dialastock\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\dialastock\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\dialastock\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\dialastock\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\dialastock\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\dialastock\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\dialastock\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\dialastock\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\dialastock\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\dialastock\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\dialastock\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\dialastock\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\dialastock\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\dialastock\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\dialastock\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\dialastock\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\dialastock\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\dialastock\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\dialastock\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\dialastock\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\dialastock\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\dialastock\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\dialastock\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\dialastock\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\dialastock\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\dialastock\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\dialastock\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\dialastock\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\dialastock\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\dialastock\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\dialastock\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\dialastock\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\dialastock\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\dialastock\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\dialastock\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\dialastock\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\dialastock\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\dialastock\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\dialastock\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\dialastock\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\dialastock\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\dialastock\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\dialastock\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\dialastock\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\dialastock\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\dialastock\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\dialastock\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\dialastock\obj\Debug\net9.0\dialastock.csproj.AssemblyReference.cache
+C:\dialastock\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\dialastock\obj\Debug\net9.0\dialastock.GeneratedMSBuildEditorConfig.editorconfig
+C:\dialastock\obj\Debug\net9.0\dialastock.AssemblyInfoInputs.cache
+C:\dialastock\obj\Debug\net9.0\dialastock.AssemblyInfo.cs
+C:\dialastock\obj\Debug\net9.0\dialastock.csproj.CoreCompileInputs.cache
+C:\dialastock\obj\Debug\net9.0\dialastock.MvcApplicationPartsAssemblyInfo.cache
+C:\dialastock\obj\Debug\net9.0\dialastock.RazorAssemblyInfo.cache
+C:\dialastock\obj\Debug\net9.0\dialastock.RazorAssemblyInfo.cs
+C:\dialastock\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\dialastock\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\dialastock\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\dialastock\obj\Debug\net9.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\dialastock\obj\Debug\net9.0\scopedcss\bundle\dialastock.styles.css
+C:\dialastock\obj\Debug\net9.0\scopedcss\projectbundle\dialastock.bundle.scp.css
+C:\dialastock\obj\Debug\net9.0\compressed\dkx6dektoj-61n19gt1b8.gz
+C:\dialastock\obj\Debug\net9.0\compressed\rcjib5cy8b-bqjiyaj88i.gz
+C:\dialastock\obj\Debug\net9.0\compressed\1a2plhgkcg-c2jlpeoesf.gz
+C:\dialastock\obj\Debug\net9.0\compressed\bfn2mdgw6r-erw9l3u2r3.gz
+C:\dialastock\obj\Debug\net9.0\compressed\iaxgmd0tig-aexeepp0ev.gz
+C:\dialastock\obj\Debug\net9.0\compressed\s9w37rmzcg-d7shbmvgxk.gz
+C:\dialastock\obj\Debug\net9.0\compressed\1d0e9sztj2-ausgxo2sd3.gz
+C:\dialastock\obj\Debug\net9.0\compressed\vksrudv0sp-k8d9w2qqmf.gz
+C:\dialastock\obj\Debug\net9.0\compressed\znd6uluqzp-cosvhxvwiu.gz
+C:\dialastock\obj\Debug\net9.0\compressed\02wfyb4o35-ub07r2b239.gz
+C:\dialastock\obj\Debug\net9.0\compressed\z1znv2ep2u-fvhpjtyr6v.gz
+C:\dialastock\obj\Debug\net9.0\compressed\g1eyek8etr-b7pk76d08c.gz
+C:\dialastock\obj\Debug\net9.0\compressed\2awajuvutr-fsbi9cje9m.gz
+C:\dialastock\obj\Debug\net9.0\compressed\20lla3y8my-rzd6atqjts.gz
+C:\dialastock\obj\Debug\net9.0\compressed\xbs9mi0gdv-ee0r1s7dh0.gz
+C:\dialastock\obj\Debug\net9.0\compressed\ka6wfto6jw-dxx9fxp4il.gz
+C:\dialastock\obj\Debug\net9.0\compressed\58p7fzg237-jd9uben2k1.gz
+C:\dialastock\obj\Debug\net9.0\compressed\6urud5u2ua-khv3u5hwcm.gz
+C:\dialastock\obj\Debug\net9.0\compressed\gw9k2p3az8-r4e9w2rdcm.gz
+C:\dialastock\obj\Debug\net9.0\compressed\wb99hwoof4-lcd1t2u6c8.gz
+C:\dialastock\obj\Debug\net9.0\compressed\u4t9pbt8z1-c2oey78nd0.gz
+C:\dialastock\obj\Debug\net9.0\compressed\a6qlzdf8co-tdbxkamptv.gz
+C:\dialastock\obj\Debug\net9.0\compressed\m81chkbh0j-j5mq2jizvt.gz
+C:\dialastock\obj\Debug\net9.0\compressed\msaqmxd2i0-06098lyss8.gz
+C:\dialastock\obj\Debug\net9.0\compressed\xb0x88fvom-nvvlpmu67g.gz
+C:\dialastock\obj\Debug\net9.0\compressed\kypqpc6t24-s35ty4nyc5.gz
+C:\dialastock\obj\Debug\net9.0\compressed\njepj4ydkx-pj5nd1wqec.gz
+C:\dialastock\obj\Debug\net9.0\compressed\7dhhrm1qli-46ein0sx1k.gz
+C:\dialastock\obj\Debug\net9.0\compressed\lz5aqlv9fh-v0zj4ognzu.gz
+C:\dialastock\obj\Debug\net9.0\compressed\fuvi4u5a9f-37tfw0ft22.gz
+C:\dialastock\obj\Debug\net9.0\compressed\kdigqz3pvv-hrwsygsryq.gz
+C:\dialastock\obj\Debug\net9.0\compressed\kxd4n8z81n-pk9g2wxc8p.gz
+C:\dialastock\obj\Debug\net9.0\compressed\cjmwfq9b8y-ft3s53vfgj.gz
+C:\dialastock\obj\Debug\net9.0\compressed\aip5thsqzh-6cfz1n2cew.gz
+C:\dialastock\obj\Debug\net9.0\compressed\ra9nh15xui-6pdc2jztkx.gz
+C:\dialastock\obj\Debug\net9.0\compressed\kkhyecgg3c-493y06b0oq.gz
+C:\dialastock\obj\Debug\net9.0\compressed\jtafz2nwne-iovd86k7lj.gz
+C:\dialastock\obj\Debug\net9.0\compressed\tpbbgocxds-vr1egmr9el.gz
+C:\dialastock\obj\Debug\net9.0\compressed\isgbaeboyu-kbrnm935zg.gz
+C:\dialastock\obj\Debug\net9.0\compressed\2dsh4w3ek3-jj8uyg4cgr.gz
+C:\dialastock\obj\Debug\net9.0\compressed\061w8fls20-y7v9cxd14o.gz
+C:\dialastock\obj\Debug\net9.0\compressed\mhvjx24adc-notf2xhcfb.gz
+C:\dialastock\obj\Debug\net9.0\compressed\vk5ht181vo-h1s4sie4z3.gz
+C:\dialastock\obj\Debug\net9.0\compressed\o32p2h9r8i-63fj8s7r0e.gz
+C:\dialastock\obj\Debug\net9.0\compressed\q0oi0v6n3s-0j3bgjxly4.gz
+C:\dialastock\obj\Debug\net9.0\compressed\qbm1z10pcj-47otxtyo56.gz
+C:\dialastock\obj\Debug\net9.0\compressed\mvftfsg5kz-4v8eqarkd7.gz
+C:\dialastock\obj\Debug\net9.0\compressed\9nkttsbawo-356vix0kms.gz
+C:\dialastock\obj\Debug\net9.0\compressed\pyyx12ppfl-83jwlth58m.gz
+C:\dialastock\obj\Debug\net9.0\compressed\ddmugm9cxj-mrlpezrjn3.gz
+C:\dialastock\obj\Debug\net9.0\compressed\3yi8b0tbjg-lzl9nlhx6b.gz
+C:\dialastock\obj\Debug\net9.0\compressed\dsx10e9db2-ag7o75518u.gz
+C:\dialastock\obj\Debug\net9.0\compressed\4bmon3agb0-x0q3zqp4vz.gz
+C:\dialastock\obj\Debug\net9.0\compressed\d5hwtzzb91-0i3buxo5is.gz
+C:\dialastock\obj\Debug\net9.0\compressed\28g3m6kg37-o1o13a6vjx.gz
+C:\dialastock\obj\Debug\net9.0\compressed\hp9qo480wj-ttgo8qnofa.gz
+C:\dialastock\obj\Debug\net9.0\compressed\3v15pe6qyp-2z0ns9nrw6.gz
+C:\dialastock\obj\Debug\net9.0\compressed\d218v5rb1d-muycvpuwrr.gz
+C:\dialastock\obj\Debug\net9.0\compressed\ytygscso3y-87fc7y1x7t.gz
+C:\dialastock\obj\Debug\net9.0\compressed\bjt377kdsg-mlv21k5csn.gz
+C:\dialastock\obj\Debug\net9.0\compressed\846up0wdgu-4nev0qnze9.gz
+C:\dialastock\obj\Debug\net9.0\compressed\l42ojnmqf7-4nev0qnze9.gz
+C:\dialastock\obj\Debug\net9.0\staticwebassets.build.json
+C:\dialastock\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\dialastock\obj\Debug\net9.0\staticwebassets.development.json
+C:\dialastock\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\dialastock\obj\Debug\net9.0\dialastock.csproj.Up2Date
+C:\dialastock\obj\Debug\net9.0\dialastock.dll
+C:\dialastock\obj\Debug\net9.0\refint\dialastock.dll
+C:\dialastock\obj\Debug\net9.0\dialastock.pdb
+C:\dialastock\obj\Debug\net9.0\dialastock.genruntimeconfig.cache
+C:\dialastock\obj\Debug\net9.0\ref\dialastock.dll
+C:\dialastock\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\dialastock\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\dialastock\obj\Debug\net9.0\compressed\szvijti0vz-01e38ngu0d.gz
+C:\dialastock\obj\Debug\net9.0\compressed\aa6r0i1a9f-0r3oo797vj.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\appsettings.json
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\dialastock.staticwebassets.runtime.json
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\dialastock.staticwebassets.endpoints.json
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\dialastock.exe
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\dialastock.deps.json
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\dialastock.runtimeconfig.json
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\dialastock.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\dialastock.pdb
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Humanizer.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\dialastock.csproj.AssemblyReference.cache
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\dialastock.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\dialastock.AssemblyInfoInputs.cache
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\dialastock.AssemblyInfo.cs
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\dialastock.csproj.CoreCompileInputs.cache
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\dialastock.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\dialastock.RazorAssemblyInfo.cache
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\dialastock.RazorAssemblyInfo.cs
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\scopedcss\bundle\dialastock.styles.css
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\aa6r0i1a9f-0r3oo797vj.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\dkx6dektoj-61n19gt1b8.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\szvijti0vz-01e38ngu0d.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\rcjib5cy8b-bqjiyaj88i.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\1a2plhgkcg-c2jlpeoesf.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\bfn2mdgw6r-erw9l3u2r3.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\iaxgmd0tig-aexeepp0ev.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\s9w37rmzcg-d7shbmvgxk.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\1d0e9sztj2-ausgxo2sd3.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\vksrudv0sp-k8d9w2qqmf.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\znd6uluqzp-cosvhxvwiu.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\02wfyb4o35-ub07r2b239.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\z1znv2ep2u-fvhpjtyr6v.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\g1eyek8etr-b7pk76d08c.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\2awajuvutr-fsbi9cje9m.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\20lla3y8my-rzd6atqjts.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\xbs9mi0gdv-ee0r1s7dh0.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\ka6wfto6jw-dxx9fxp4il.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\58p7fzg237-jd9uben2k1.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\6urud5u2ua-khv3u5hwcm.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\gw9k2p3az8-r4e9w2rdcm.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\wb99hwoof4-lcd1t2u6c8.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\u4t9pbt8z1-c2oey78nd0.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\a6qlzdf8co-tdbxkamptv.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\m81chkbh0j-j5mq2jizvt.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\msaqmxd2i0-06098lyss8.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\xb0x88fvom-nvvlpmu67g.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\kypqpc6t24-s35ty4nyc5.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\njepj4ydkx-pj5nd1wqec.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\7dhhrm1qli-46ein0sx1k.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\lz5aqlv9fh-v0zj4ognzu.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\fuvi4u5a9f-37tfw0ft22.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\kdigqz3pvv-hrwsygsryq.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\kxd4n8z81n-pk9g2wxc8p.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\cjmwfq9b8y-ft3s53vfgj.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\aip5thsqzh-6cfz1n2cew.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\ra9nh15xui-6pdc2jztkx.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\kkhyecgg3c-493y06b0oq.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\jtafz2nwne-iovd86k7lj.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\tpbbgocxds-vr1egmr9el.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\isgbaeboyu-kbrnm935zg.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\2dsh4w3ek3-jj8uyg4cgr.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\061w8fls20-y7v9cxd14o.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\mhvjx24adc-notf2xhcfb.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\vk5ht181vo-h1s4sie4z3.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\o32p2h9r8i-63fj8s7r0e.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\q0oi0v6n3s-0j3bgjxly4.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\qbm1z10pcj-47otxtyo56.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\mvftfsg5kz-4v8eqarkd7.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\9nkttsbawo-356vix0kms.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\pyyx12ppfl-83jwlth58m.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\ddmugm9cxj-mrlpezrjn3.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\3yi8b0tbjg-lzl9nlhx6b.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\dsx10e9db2-ag7o75518u.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\4bmon3agb0-x0q3zqp4vz.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\d5hwtzzb91-0i3buxo5is.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\28g3m6kg37-o1o13a6vjx.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\hp9qo480wj-ttgo8qnofa.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\3v15pe6qyp-2z0ns9nrw6.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\d218v5rb1d-muycvpuwrr.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\ytygscso3y-87fc7y1x7t.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\bjt377kdsg-mlv21k5csn.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\dialastock.csproj.Up2Date
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\dialastock.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\refint\dialastock.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\dialastock.pdb
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\dialastock.genruntimeconfig.cache
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\ref\dialastock.dll
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\sp7y80b3zt-rlrxpiw2do.gz
+C:\Users\RC_Student_Lab\OneDrive - ADvTECH Ltd\Desktop\dialastock\obj\Debug\net9.0\compressed\5n6zzv36j5-v5353wk25j.gz

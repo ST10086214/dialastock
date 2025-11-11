@@ -1,0 +1,189 @@
+@page
+@model AboutModel
+@{
+    ViewData["Title"] = "About Us";
+    Layout = "_WebsiteLayout";
+}
+
+<!-- Hero Section -->
+<section class="section-padding position-relative" style="background-color: #dc2626; padding-bottom: 100px;">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h1 class="fw-bold mb-4 text-white" style="font-size: 3rem;">About Us</h1>
+            <p class="lead text-white" style="max-width: 800px; margin: 0 auto;">
+                South Africa's leading provider of professional stocktaking services since 1989
+            </p>
+        </div>
+    </div>
+    <div class="wave-divider">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M0,120V73.71c47.79-22.2,103.59-32.17,158-28,70.36,5.37,136.33,33.31,206.8,37.5C438.64,87.57,512.34,66.33,583,47.95c69.27-18,138.3-24.88,209.4-13.08,36.15,6,69.85,17.84,104.45,29.34C989.49,95,1113,134.29,1200,67.53V120Z" opacity=".25" fill="#fca5a5"></path>
+            <path d="M0,120V104.19C13,83.08,27.64,63.14,47.69,47.95,99.41,8.73,165,9,224.58,28.42c31.15,10.15,60.09,26.07,89.67,39.8,40.92,19,84.73,46,130.83,49.67,36.26,2.85,70.9-9.42,98.6-31.56,31.77-25.39,62.32-62,103.63-73,40.44-10.79,81.35,6.69,119.13,24.28s75.16,39,116.92,43.05c59.73,5.85,113.28-22.88,168.9-38.84,30.2-8.66,59-6.17,87.09,7.5,22.43,10.89,48,26.93,60.65,49.24V120Z" opacity=".5" fill="#fca5a5"></path>
+            <path d="M0,120V114.37C149.93,61,314.09,48.68,475.83,77.43c43,7.64,84.23,20.12,127.61,26.46,59,8.63,112.48-12.24,165.56-35.4C827.93,42.78,886,24.76,951.2,30c86.53,7,172.46,45.71,248.8,84.81V120Z" fill="#ffffff"></path>
+        </svg>
+    </div>
+</section>
+
+<style>
+.wave-divider {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    line-height: 0;
+}
+
+.wave-divider svg {
+    width: 100%;
+    height: 80px;
+}
+</style>
+
+
+<!-- Team Section -->
+<section class="bg-light section-padding">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 order-lg-2">
+                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                     alt="Expert team members" 
+                     class="img-fluid rounded-3 shadow-lg">
+            </div>
+            
+            <div class="col-lg-6 order-lg-1">
+                <h2 class="fw-bold mb-4" style="font-size: 2rem;">Our Story</h2>
+                <div class="text-muted mb-4" style="line-height: 1.8;">
+                    <p>
+                        Dial a Stocktaker was founded in 1989 with a simple mission: to provide accurate and efficient stocktaking services to businesses of all sizes across South Africa. Our founder, 
+                        having worked in retail inventory management for 15 years, identified a critical gap in the market for reliable stocktaking services.
+                    </p>
+                    <p>
+                        Starting with just a small team of five stocktakers serving local businesses in Johannesburg, we've grown to over 3000 active stocktakers 
+                        and 5000 students nationwide. Our commitment to accuracy, efficiency, and excellent service has made us the preferred stocktaking partner for thousands of businesses.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Values Section -->
+<section class="section-padding">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold mb-3" style="font-size: 2rem;">Our Values</h2>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 text-center" style="background-color: #f8f9fa; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);">
+                    <div class="card-body p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Accuracy</h4>
+                        <p class="text-muted">
+                            We pride ourselves on delivering the most accurate stock counts in the industry.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 text-center" style="background-color: #f8f9fa; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);">
+                    <div class="card-body p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-shield"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Integrity</h4>
+                        <p class="text-muted">
+                            We operate with complete honesty and transparency in all our dealings.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 text-center" style="background-color: #f8f9fa; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);">
+                    <div class="card-body p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Efficiency</h4>
+                        <p class="text-muted">
+                            Our processes are designed to minimize disruption to your business operations.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 border-0 text-center" style="background-color: #f8f9fa; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);">
+                    <div class="card-body p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Empowerment</h4>
+                        <p class="text-muted">
+                            We invest in our team, providing skills development and growth opportunities.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--Standards Section-->
+<section class="section-padding bg-light">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold mb-3" style="font-size: 2.5rem;">Our Standards</h2>
+            <p class="lead text-muted">
+                At Dial a Stocktaker, we maintain the highest standards in the industry:
+            </p>
+        </div>
+        
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="list-group list-group-flush">
+                    <div class="list-group-item border-0 bg-transparent py-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check text-primary mt-1 me-3"></i>
+                            <div class="text-start">
+                                <p class="text-muted mb-0">All stocktakers undergo rigorous background checks and training</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="list-group-item border-0 bg-transparent py-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check text-primary mt-1 me-3"></i>
+                            <div class="text-start">
+                                <p class="text-muted mb-0">Regular performance reviews and ongoing professional development</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="list-group-item border-0 bg-transparent py-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check text-primary mt-1 me-3"></i>
+                            <div class="text-start">
+                                <p class="text-muted mb-0">Strict confidentiality protocols for all client information</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="list-group-item border-0 bg-transparent py-3">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-check text-primary mt-1 me-3"></i>
+                            <div class="text-start">
+                                <p class="text-muted mb-0">Comprehensive insurance coverage for all stocktaking operations</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

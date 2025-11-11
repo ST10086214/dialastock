@@ -1,0 +1,275 @@
+@page
+@{
+    ViewData["Title"] = "Jobs";
+    Layout = "_AppLayout";
+}
+
+<div class="container mt-4">
+    <div class="portal-header">
+        <h1>Jobs</h1>
+        <a href="/App/Jobs/Create" class="btn btn-primary">CREATE JOB</a>
+    </div>
+
+    <!-- Status Tabs -->
+    <div class="tab-nav">
+        <button class="tab-item" data-status="scheduled">Scheduled</button>
+        <button class="tab-item active" data-status="in-progress">In Progress</button>
+        <button class="tab-item" data-status="completed">Completed</button>
+    </div>
+
+    <!-- Jobs List -->
+    <div class="job-list">
+        <!-- Job Card 1 -->
+        <div class="job-card" data-status="in-progress">
+            <div class="job-header">
+                <div class="job-id">0987</div>
+                <div class="job-status status-in-progress">In Progress</div>
+            </div>
+            <div class="job-details">
+                <div class="job-detail">
+                    <span class="job-label">Location:</span>
+                    <span class="job-value">Bara</span>
+                </div>
+                <div class="job-detail">
+                    <span class="job-label">Team:</span>
+                    <span class="job-value">jimmy</span>
+                </div>
+                <div class="job-detail">
+                    <span class="job-label">Date:</span>
+                    <span class="job-value">Nov 04, 2025</span>
+                </div>
+            </div>
+            <div class="job-actions">
+                <a href="/App/Jobs/Details/0987" class="btn btn-outline btn-sm">VIEW DETAILS</a>
+                <a href="/App/Jobs/Report/0987" class="btn btn-outline btn-sm">VIEW REPORT</a>
+            </div>
+        </div>
+
+        <!-- Job Card 2 -->
+        <div class="job-card" data-status="in-progress">
+            <div class="job-header">
+                <div class="job-id">sth</div>
+                <div class="job-status status-in-progress">In Progress</div>
+            </div>
+            <div class="job-details">
+                <div class="job-detail">
+                    <span class="job-label">Location:</span>
+                    <span class="job-value">backed</span>
+                </div>
+                <div class="job-detail">
+                    <span class="job-label">Team:</span>
+                    <span class="job-value">pops</span>
+                </div>
+                <div class="job-detail">
+                    <span class="job-label">Date:</span>
+                    <span class="job-value">Oct 28, 2025</span>
+                </div>
+            </div>
+            <div class="job-actions">
+                <a href="/App/Jobs/Details/sth" class="btn btn-outline btn-sm">VIEW DETAILS</a>
+                <a href="/App/Jobs/Report/sth" class="btn btn-outline btn-sm">VIEW REPORT</a>
+            </div>
+        </div>
+
+        <!-- Job Card 3 -->
+        <div class="job-card" data-status="in-progress">
+            <div class="job-header">
+                <div class="job-id">ST-2023-055</div>
+                <div class="job-status status-in-progress">In Progress</div>
+            </div>
+            <div class="job-details">
+                <div class="job-detail">
+                    <span class="job-label">Location:</span>
+                    <span class="job-value">Main Warehouse</span>
+                </div>
+                <div class="job-detail">
+                    <span class="job-label">Team:</span>
+                    <span class="job-value">Team A</span>
+                </div>
+                <div class="job-detail">
+                    <span class="job-label">Date:</span>
+                    <span class="job-value">Jun 10, 2023</span>
+                </div>
+            </div>
+            <div class="job-actions">
+                <a href="/App/Jobs/Details/ST-2023-055" class="btn btn-outline btn-sm">VIEW DETAILS</a>
+                <a href="/App/Jobs/Report/ST-2023-055" class="btn btn-outline btn-sm">VIEW REPORT</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .portal-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 2rem;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    .tab-nav {
+        display: flex;
+        border-bottom: 1px solid #e2e8f0;
+        margin-bottom: 1.5rem;
+        overflow-x: auto;
+    }
+
+    .tab-item {
+        padding: 0.75rem 1.5rem;
+        background: none;
+        border: none;
+        color: #64748b;
+        font-weight: 500;
+        cursor: pointer;
+        border-bottom: 2px solid transparent;
+        transition: all 0.2s ease;
+        white-space: nowrap;
+    }
+
+    .tab-item:hover {
+        color: #dc2626;
+    }
+
+    .tab-item.active {
+        color: #dc2626;
+        border-bottom-color: #dc2626;
+    }
+
+    .job-list {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .job-card {
+        background: #ffffff;
+        border-radius: 8px;
+        padding: 1.5rem;
+        border: 1px solid #e2e8f0;
+        transition: all 0.2s ease;
+    }
+
+    .job-card:hover {
+        box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        border-color: #dc2626;
+    }
+
+    .job-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 1rem;
+    }
+
+    .job-id {
+        font-weight: 600;
+        color: #1e293b;
+        font-size: 1.125rem;
+    }
+
+    .job-status {
+        padding: 0.25rem 0.75rem;
+        border-radius: 9999px;
+        font-size: 0.75rem;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+    }
+
+    .status-in-progress {
+        background: #dbeafe;
+        color: #2563eb;
+    }
+
+    .status-scheduled {
+        background: #fef3c7;
+        color: #d97706;
+    }
+
+    .status-completed {
+        background: #d1fae5;
+        color: #059669;
+    }
+
+    .job-details {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .job-detail {
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+
+    .job-label {
+        font-size: 0.875rem;
+        color: #64748b;
+    }
+
+    .job-value {
+        font-weight: 500;
+        color: #1e293b;
+    }
+
+    .job-actions {
+        display: flex;
+        gap: 0.75rem;
+    }
+
+    .btn-outline {
+        background: transparent;
+        border: 1px solid #e2e8f0;
+        color: #1e293b;
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 0.875rem;
+        transition: all 0.2s ease;
+    }
+
+    .btn-outline:hover {
+        background: #f8fafc;
+        border-color: #dc2626;
+        color: #dc2626;
+    }
+
+    .job-card.hidden {
+        display: none;
+    }
+</style>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const tabItems = document.querySelectorAll('.tab-item');
+        const jobCards = document.querySelectorAll('.job-card');
+
+        function filterJobsByStatus(status) {
+            jobCards.forEach(card => {
+                if (card.getAttribute('data-status') === status) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        filterJobsByStatus('in-progress');
+
+        tabItems.forEach(tab => {
+            tab.addEventListener('click', function() {
+                tabItems.forEach(t => t.classList.remove('active'));
+                this.classList.add('active');
+
+                const status = this.getAttribute('data-status');
+                filterJobsByStatus(status);
+            });
+        });
+
+        console.log('Jobs page loaded successfully');
+    });
+</script>

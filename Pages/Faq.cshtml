@@ -1,0 +1,181 @@
+@page
+@model FaqModel
+@{
+    ViewData["Title"] = "Faq";
+    Layout = "_WebsiteLayout";
+}
+<!-- FAQ Section -->
+    <section class="section-padding position-relative" style="background-color: #dc2626; padding-bottom: 100px;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="fw-bold mb-4 text-white" style="font-size: 3rem;">Frequently Asked Questions</h1>
+                <p class="lead text-white" style="max-width: 800px; margin: 0 auto;">
+                    Find answers to common questions about our stocktaking services
+            </div>
+        </div>
+        <div class="wave-divider">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,120V73.71c47.79-22.2,103.59-32.17,158-28,70.36,5.37,136.33,33.31,206.8,37.5C438.64,87.57,512.34,66.33,583,47.95c69.27-18,138.3-24.88,209.4-13.08,36.15,6,69.85,17.84,104.45,29.34C989.49,95,1113,134.29,1200,67.53V120Z" opacity=".25" fill="#fca5a5"></path>
+                <path d="M0,120V104.19C13,83.08,27.64,63.14,47.69,47.95,99.41,8.73,165,9,224.58,28.42c31.15,10.15,60.09,26.07,89.67,39.8,40.92,19,84.73,46,130.83,49.67,36.26,2.85,70.9-9.42,98.6-31.56,31.77-25.39,62.32-62,103.63-73,40.44-10.79,81.35,6.69,119.13,24.28s75.16,39,116.92,43.05c59.73,5.85,113.28-22.88,168.9-38.84,30.2-8.66,59-6.17,87.09,7.5,22.43,10.89,48,26.93,60.65,49.24V120Z" opacity=".5" fill="#fca5a5"></path>
+                <path d="M0,120V114.37C149.93,61,314.09,48.68,475.83,77.43c43,7.64,84.23,20.12,127.61,26.46,59,8.63,112.48-12.24,165.56-35.4C827.93,42.78,886,24.76,951.2,30c86.53,7,172.46,45.71,248.8,84.81V120Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+    </section>
+    <style>
+        .wave-divider {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            line-height: 0;
+        }
+
+        .wave-divider svg {
+            width: 100%;
+            height: 80px;
+        }
+    </style>
+    <!-- Questions Section -->
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <div class="accordion border-0 shadow-lg" id="faqAccordion" style="border-radius: 20px; overflow: hidden;">
+                <div class="accordion-item border-0">
+                    <h2 class="accordion-header" id="faq1">
+                        <button class="accordion-button border-0 fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" style="background-color: #f8f9fa;">
+                            What is stocktaking and why is it important?
+                        </button>
+                    </h2>
+                    <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body" style="background-color: white;">
+                            Stocktaking is the process of counting and verifying all inventory items in your business. It's crucial for accurate financial reporting, identifying discrepancies, reducing losses, and maintaining optimal stock levels. Regular stocktaking helps businesses make informed decisions about purchasing, pricing, and inventory management.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item border-0">
+                    <h2 class="accordion-header" id="faq2">
+                        <button class="accordion-button border-0 fw-semibold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" style="background-color: #f8f9fa;">
+                            How often should I conduct stocktaking?
+                        </button>
+                    </h2>
+                    <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body" style="background-color: white;">
+                            The frequency depends on your business type and size. Retail businesses typically conduct stocktaking annually or bi-annually, while warehouses might benefit from quarterly counts. We also offer cycle counting programs for continuous inventory monitoring throughout the year.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item border-0">
+                    <h2 class="accordion-header" id="faq3">
+                        <button class="accordion-button border-0 fw-semibold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" style="background-color: #f8f9fa;">
+                            How long does a stocktake typically take?
+                        </button>
+                    </h2>
+                    <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body" style="background-color: white;">
+                            The duration varies based on inventory size, location complexity, and specific requirements. A small retail store might take 4-8 hours, while a large warehouse could require 1-3 days. We provide time estimates during our initial consultation based on your specific needs.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item border-0">
+                    <h2 class="accordion-header" id="faq4">
+                        <button class="accordion-button border-0 fw-semibold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" style="background-color: #f8f9fa;">
+                            Do I need to close my business during stocktaking?
+                        </button>
+                    </h2>
+                    <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body" style="background-color: white;">
+                            Not necessarily. We can work around your business hours, conducting stocktaking during off-hours, weekends, or holidays. For retail businesses, we often work after closing hours to minimize disruption. We'll discuss the best approach during our consultation.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item border-0">
+                    <h2 class="accordion-header" id="faq5">
+                        <button class="accordion-button border-0 fw-semibold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" style="background-color: #f8f9fa;">
+                            What technology do you use for stocktaking?
+                        </button>
+                    </h2>
+                    <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body" style="background-color: white;">
+                            We use modern handheld scanners, barcode readers, and specialized inventory software to ensure accuracy and efficiency. Our equipment can integrate with most existing inventory management systems, and we provide detailed digital reports upon completion.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item border-0">
+                    <h2 class="accordion-header" id="faq6">
+                        <button class="accordion-button border-0 fw-semibold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse6" style="background-color: #f8f9fa;">
+                            How accurate are your stocktaking results?
+                        </button>
+                    </h2>
+                    <div id="collapse6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body" style="background-color: white;">
+                            We pride ourselves on achieving 99%+ accuracy rates. Our trained professionals use double-checking procedures, advanced scanning technology, and quality control measures throughout the process. All results are verified before final reporting.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item border-0">
+                    <h2 class="accordion-header" id="faq7">
+                        <button class="accordion-button border-0 fw-semibold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse7" style="background-color: #f8f9fa;">
+                            What preparation is needed before stocktaking?
+                        </button>
+                    </h2>
+                    <div id="collapse7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body" style="background-color: white;">
+                            We provide a comprehensive preparation checklist, but generally you'll need to organize inventory areas, ensure all items are properly labeled, complete any pending transactions, and provide access to relevant systems. Our team will guide you through the specific requirements for your business.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item border-0">
+                    <h2 class="accordion-header" id="faq8">
+                        <button class="accordion-button border-0 fw-semibold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse8" style="background-color: #f8f9fa;">
+                            How much does stocktaking cost?
+                        </button>
+                    </h2>
+                    <div id="collapse8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body" style="background-color: white;">
+                            Costs vary based on inventory size, complexity, location, and specific requirements. We offer competitive pricing and provide detailed quotes after assessing your needs. Contact us for a free consultation and customized quote for your business.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item border-0">
+                    <h2 class="accordion-header" id="faq9">
+                        <button class="accordion-button border-0 fw-semibold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse9" style="background-color: #f8f9fa;">
+                            Do you provide reports after stocktaking?
+                        </button>
+                    </h2>
+                    <div id="collapse9" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body" style="background-color: white;">
+                            Yes, we provide comprehensive reports including item counts, variance analysis, recommendations, and digital files compatible with your accounting software. Reports are typically delivered within 24-48 hours of completing the stocktake.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item border-0">
+                    <h2 class="accordion-header" id="faq10">
+                        <button class="accordion-button border-0 fw-semibold collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse10" style="background-color: #f8f9fa;">
+                            Are your services insured?
+                        </button>
+                    </h2>
+                    <div id="collapse10" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body" style="background-color: white;">
+                            Yes, we carry comprehensive professional indemnity and public liability insurance. All our team members are background-checked and trained in confidentiality procedures to protect your business interests.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <h4 class="fw-bold">Still have questions?</h4>
+                <p class="text-muted">We're here to help! Contact us for personalized assistance.</p>
+                <a href="/Contact" class="btn px-4 py-2 fw-semibold" style="background-color: #dc2626; color: white; border-radius: 8px;">Contact Us</a>
+            </div>
+        </div>
+    </div>
+
+
